@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.excetek.com/sitemap.xml
